@@ -1,0 +1,12 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Rapports générés par le script
+infos fichier/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
