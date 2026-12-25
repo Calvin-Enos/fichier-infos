@@ -1,0 +1,13 @@
+# fichier-infos — dépendances Python
+#
+# L'exécution de fichier_infos.py utilise 100 % la bibliothèque standard Python.
+# Aucune dépendance pip n'est requise pour analyser des fichiers : Python 3.9+ suffit.
+#
+# Dépendance de développement (optionnelle, uniquement pour lancer les tests) :
+#   pytest
+#
+# Pour installer pytest dans l'environnement virtuel :
+#   Windows        : .venv\Scripts\python.exe -m pip install pytest
+#   Linux / macOS  : .venv/bin/python -m pip install pytest
+#
+# pytest>=7.0
