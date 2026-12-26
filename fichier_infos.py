@@ -3,15 +3,6 @@
 fichier_infos.py - Tout savoir sur n'importe quel fichier, en lecture seule
 ==========================================================================
 
-USER STORY
-  En tant qu'utilisateur,
-  je lance le script et je colle (ou glisse) le chemin d'un fichier ou d'un dossier,
-  je vois d'abord un tableau de synthèse, puis toutes les informations classées dans des
-  tableaux ASCII strictement alignés : système, identification réelle par signature
-  (magic bytes), sécurité, empreintes, entropie, et une analyse propre au contenu
-  (texte, JSON, CSV, archive, image, base SQLite, PDF, exécutable...). Un rapport texte
-  garde le détail, et en quittant un récapitulatif résume tous les fichiers analysés.
-
 Ce qui est affiché
   - Synthèse       : nom, type réel, taille, SHA-256, nature, entropie, statut
   - Fichier        : dossier, lien symbolique, tailles, dates, permissions, propriétaire,
